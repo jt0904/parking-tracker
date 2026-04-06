@@ -1,0 +1,11 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {
+  };
+  objectVersion = 54;
+  objects = {
+  /* Minimal Xcode project — generate full one via `flutter create .` */
+  };
+  rootObject = "97C146E61CF9000F007C117D";
+}

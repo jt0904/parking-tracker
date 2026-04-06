@@ -1,0 +1,47 @@
+# Flutter/Dart
+*.mode1v3
+*.mode2v3
+*.moved-aside
+*.pbxuser
+*~
+.buildlog/
+.history
+build/
+.packages
+.pub-cache/
+.pub/
+# Android
+*.apk
+*.ap_
+*.aab
+*.class
+*.jar
+*.dex
+*.scm
+*.ss
+classes/
+bin/
+gen/
+out/
+captures/
+.gradle/
+local.properties
+*.lock
+# iOS
+**/ios/.generated/
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.xccheckout
+**/ios/**/*.xcscmblueprint
+**/ios/**/*.xcscheme
+**/ios/**/*.xcsession
+.flutter-plugins-dependencies
+.flutter-plugins
+# macOS
+**/macos/Flutter/ephemeral/
+# Windows
+**/windows/flutter/ephemeral/
+# Linux
+**/linux/flutter/ephemeral/
